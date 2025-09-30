@@ -1,1 +1,34 @@
+/* Tailwind CSS layers */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
 /* You can add global styles to this file, and also import other style files */
+
+/* Custom Icon Classes - simple emoji placeholders. Replace with your icon library if needed */
+.icon-calculator::before { content: "📊"; }
+.icon-wrench::before { content: "🔧"; }
+.icon-home::before { content: "🏠"; }
+.icon-check::before { content: "✓"; }
+.icon-zap::before { content: "⚡"; }
+.icon-trending-up::before { content: "📈"; }
+.icon-bar-chart-3::before { content: "📊"; }
+.icon-settings::before { content: "⚙️"; }
+.icon-droplets::before { content: "💧"; }
+.icon-users::before { content: "👥"; }
+.icon-star::before { content: "⭐"; }
+.icon-arrow-right::before { content: "→"; }
+.icon-phone::before { content: "📞"; }
+.icon-mail::before { content: "📧"; }
+.icon-agreement::before { content: "📝"; } /* Leistungsvereinbarung */
+
+/* Reset default italics on <i> for our icon classes */
+i[class^="icon-"],
+i[class*=" icon-"],
+.icon {
+	font-style: normal !important;
+	font-weight: normal;
+	line-height: 1;
+}
+
+/* (Removed custom utility classes; using Tailwind utilities inline now) */

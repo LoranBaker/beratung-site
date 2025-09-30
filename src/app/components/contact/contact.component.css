@@ -1,0 +1,21 @@
+/* contact.component.css */
+.icon-phone, .icon-users, .icon-home, .icon-mail {
+  transition: transform .25s ease;
+}
+
+.w-16:hover > .icon-phone,
+.w-16:hover > .icon-users,
+.w-16:hover > .icon-home,
+.w-16:hover > .icon-mail {
+  transform: scale(1.12);
+}
+
+.contact-icon {
+  font-size: 2.5rem; /* slightly larger (~40px) */
+  line-height: 1;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+}
